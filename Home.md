@@ -1,1 +1,1 @@
-The code generator core is for the code devployment. It can generator code quickly, and it will support some plugin to access some software, such lick the MySql.
+The code generator core is for the code devployment. It can generator code quickly, and it will support some plugin to access some software, such like the MySql.
